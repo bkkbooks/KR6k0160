@@ -21,7 +21,7 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6k0160_000.yaml, hash: 'sha256:4094b065a03f517e3d0de97ec4bf6413f08a8c205e498af7c6e7c639eff10e7a'}
+  - {seq: 0, filename: KR6k0160_000.yaml, hash: 'sha256:4711779b224a3e0095c55d201c30b2094ccb203e8eee4c2133ce401369acdeb9'}
   - {seq: 1, filename: KR6k0160_001.yaml, hash: 'sha256:999c1fa7baf6ce6d88c88901b32bf4ae87ee944d91cddd5bc93b8b16db220fab'}
   - {seq: 2, filename: KR6k0160_002.yaml, hash: 'sha256:c5d8e9c56a0b71a176c8132c1bd5603c2e658091b7100e8b5422a43cfb077327'}
   - {seq: 3, filename: KR6k0160_003.yaml, hash: 'sha256:81551257596564c6eb5f5191b23f653f3484f2e57d1299418c460288ed0a3e7e'}
@@ -38,7 +38,7 @@ assets:
   - {seq: 14, filename: KR6k0160_014.yaml, hash: 'sha256:6a4e6aca0b6e4784a5989e6f6bab6b0d2c97a96d337b17d909921e12a002750c'}
   - {seq: 15, filename: KR6k0160_015.yaml, hash: 'sha256:bca2b7c09151e1bb76389f749e392850f9ec486d4f363879f9d7bc8567be8424'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0160_000.markers.yaml, hash: 'sha256:98a5c754fb59ddcae7220770f56157ba32d717e3146ca51cc91e197a0b1eaf9b'}
+  - {seq: 0, role: markers, filename: assets/KR6k0160_000.markers.yaml, hash: 'sha256:3a54d2fef04737b5296cc5598e3bcdcd8874b0d47e340854e4f48a6a1043cc76'}
   - {seq: 1, role: markers, filename: assets/KR6k0160_001.markers.yaml, hash: 'sha256:0ce7ba688234fb8607124324b35b3f8b999358f3d3c14affa448862bbc69d15b'}
   - {seq: 2, role: markers, filename: assets/KR6k0160_002.markers.yaml, hash: 'sha256:23435c0baa734e0c9f5622e38e4f34366c6697290675f4675d04b390f3fab2a1'}
   - {seq: 3, role: markers, filename: assets/KR6k0160_003.markers.yaml, hash: 'sha256:d62bdd05933f601ecad091a1d530d8407ba58ae7fd9338a805efd7b8cda3954f'}
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6k0160_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 730-A 序
@@ -69,7 +69,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6k0160_X_000-mulu-2
     span:
-    - front
+    - body
     - 378
     - 378
   label: 凡例
@@ -79,7 +79,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6k0160_X_000-mulu-3
     span:
-    - front
+    - body
     - 940
     - 940
   label: 目次
@@ -89,7 +89,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6k0160_X_000-mulu-4
     span:
-    - front
+    - body
     - 3148
     - 3148
   label: No. 730-B 釋原序
@@ -99,7 +99,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6k0160_X_000-mulu-5
     span:
-    - front
+    - body
     - 7070
     - 7070
   label: 篇目
@@ -387,7 +387,7 @@ table_of_contents:
   label: 續附
   type: mulu
   level: 1
-hash: sha256:58588f829d1c17ffdabbff34aac3ea76c630ceb7ed97eab6f39cfe238ef3db34
+hash: sha256:258dbde110caf54fd88030cbd183f17304a54becf6bd9b2c42be37fb9f701241
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
